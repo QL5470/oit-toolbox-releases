@@ -1,15 +1,15 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "release_date": "2026-12-24",
-  "notes": "新增\n1. 更新源支持镜像兜底：GitHub 直连不可用时自动切换到 CDN 镜像，安装包下载失败时自动改用加速代理重试\n修复\n1. 部分网络环境下检查更新超时或下载失败、导致无法升级的问题",
+  "notes": "修复\n1. 镜像兜底顺序调整：更新源优先走加速代理（内容实时），CDN 镜像退为最后兜底，避免读到 CDN 缓存导致版本提示滞后",
   "downloads": {
     "linux": {
-      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.4/oit-toolbox_1.1.4_amd64.deb",
-      "sha256": "7dbf3cd1c390d38daf0a847c1a241ee7d86b8f77ed8e0a8c8f8a2b6f3961ddbc"
+      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.5/oit-toolbox_1.1.5_amd64.deb",
+      "sha256": "a3c96b2e94cca84f684f1a55ecbeb4939a7aa3c31c96319545745b21e2648291"
     },
     "windows": {
-      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.4/OIT-ToolBox-1.1.4-setup.exe",
-      "sha256": "0de069d641bee2640a508d23130b167dd9f2c3e35595778d6d85195c80aac2aa"
+      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.5/OIT-ToolBox-1.1.5-setup.exe",
+      "sha256": "9011e20283de959db8a4693811f602bbbea74cad08ac90cf4ef54e59493731ce"
     }
   }
 }

@@ -1,0 +1,11 @@
+{
+  "version": "1.1.2",
+  "release_date": "2026-12-24",
+  "notes": "占位：等待首次云端发布覆盖",
+  "downloads": {
+    "linux": {
+      "url": "http://192.168.188.215:8080/01_oit-toolbox/deb/oit-toolbox_1.1.2_amd64.deb",
+      "sha256": "a2f3b1cbe3126fbe5c36f0c453addd51997a6e49184652b5b71323d409f70892"
+    }
+  }
+}

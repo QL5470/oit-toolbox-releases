@@ -1,15 +1,15 @@
 {
-  "version": "1.1.5",
-  "release_date": "2026-12-24",
-  "notes": "修复\n1. 镜像兜底顺序调整：更新源优先走加速代理（内容实时），CDN 镜像退为最后兜底，避免读到 CDN 缓存导致版本提示滞后",
+  "version": "1.1.6",
+  "release_date": "2026-12-25",
+  "notes": "修复\n1. Windows 扫描 IP 时连续闪出大量控制台黑窗：改用系统 ICMP 接口探测，不再为每个地址启动 ping 进程（接口不可用时回退并隐藏窗口）\n2. Windows 上只能扫到少数设备：去掉并发启动命令行进程造成的资源竞争与漏报\n优化\n1. 扫描看板只重绘发生变化的小方块，避免整块区域反复刷新导致的界面闪烁",
   "downloads": {
     "linux": {
-      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.5/oit-toolbox_1.1.5_amd64.deb",
-      "sha256": "a3c96b2e94cca84f684f1a55ecbeb4939a7aa3c31c96319545745b21e2648291"
+      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.6/oit-toolbox_1.1.6_amd64.deb",
+      "sha256": "1c006d4be1436d3d48bdf59ec0b142de867425426f0a16a442073c84ad1a1174"
     },
     "windows": {
-      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.5/OIT-ToolBox-1.1.5-setup.exe",
-      "sha256": "9011e20283de959db8a4693811f602bbbea74cad08ac90cf4ef54e59493731ce"
+      "url": "https://github.com/QL5470/oit-toolbox-releases/releases/download/v1.1.6/OIT-ToolBox-1.1.6-setup.exe",
+      "sha256": "91cb4692905eb7d134de04231f10c32424e16f50b9ac653ed608f9e15d891927"
     }
   }
 }
